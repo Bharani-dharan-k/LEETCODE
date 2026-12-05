@@ -328,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3227-vowels-game-in-a-string](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3227-vowels-game-in-a-string) |
 | [3407-substring-matching-pattern](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3407-substring-matching-pattern) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -668,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2553-separate-the-digits-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3379-transformed-array) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Union Find
 |  |
 | ------- |
