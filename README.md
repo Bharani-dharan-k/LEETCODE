@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2574-left-and-right-sum-differences](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2574-left-and-right-sum-differences) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2942-find-words-containing-character](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2942-find-words-containing-character) |
+| [3028-ant-on-the-boundary](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3028-ant-on-the-boundary) |
 | [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3034-number-of-subarrays-that-match-a-pattern-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -627,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2574-left-and-right-sum-differences) |
+| [3028-ant-on-the-boundary](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3028-ant-on-the-boundary) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3719-longest-balanced-subarray-i](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3719-longest-balanced-subarray-i) |
@@ -668,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2079-watering-plants](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2079-watering-plants) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/2553-separate-the-digits-in-an-array) |
+| [3028-ant-on-the-boundary](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3028-ant-on-the-boundary) |
 | [3360-stone-removal-game](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3379-transformed-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
