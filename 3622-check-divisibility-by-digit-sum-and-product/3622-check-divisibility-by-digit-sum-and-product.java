@@ -1,12 +1,13 @@
 class Solution {
     public boolean checkDivisibility(int n) {
-        String s = String.valueOf(n);
+        int num = n;
         int sum = 0;
         int product = 1;
-        for (int i = 0; i < s.length(); i++) {
-            int digit = s.charAt(i) - '0';
+        while (num > 0) {
+            int digit = num % 10;
             sum += digit;
             product *= digit;
+            num /= 10;
         }
         int total = sum + product;
         return n % total == 0;
