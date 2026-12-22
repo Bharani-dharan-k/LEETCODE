@@ -1,12 +1,12 @@
 class Solution {
     public boolean checkGoodInteger(int n) {
-        String s = String.valueOf(n);
         int digitSum = 0;
         int squareSum = 0;
-        for (int i = 0; i < s.length(); i++) {
-            int digit = s.charAt(i) - '0';
+        while (n > 0) {
+            int digit = n % 10;
             digitSum += digit;
             squareSum += digit * digit;
+            n = n / 10;
         }
         return squareSum - digitSum >= 50;
     }
