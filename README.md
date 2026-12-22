@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3870-count-commas-in-range](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
+| [3959-check-good-integer](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3959-check-good-integer) |
 ## Binary Search
 |  |
 | ------- |
@@ -698,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3379-transformed-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3959-check-good-integer](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3959-check-good-integer) |
 ## Union Find
 |  |
 | ------- |
