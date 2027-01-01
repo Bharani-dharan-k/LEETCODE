@@ -358,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3227-vowels-game-in-a-string](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3227-vowels-game-in-a-string) |
 | [3407-substring-matching-pattern](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3407-substring-matching-pattern) |
+| [3498-reverse-degree-of-a-string](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
@@ -710,6 +711,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3028-ant-on-the-boundary](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3028-ant-on-the-boundary) |
 | [3360-stone-removal-game](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3379-transformed-array) |
+| [3498-reverse-degree-of-a-string](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3959-check-good-integer](https://github.com/Bharani-dharan-k/LEETCODE/tree/master/3959-check-good-integer) |
 ## Union Find
